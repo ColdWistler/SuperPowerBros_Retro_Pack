@@ -1,0 +1,85 @@
+CODE QUEST RPG - ANSWERS GUIDE
+=====================================
+
+EASY QUESTIONS
+==============
+
+Q: What is the result of 2 + 3?
+A: 5
+Explanation: Basic addition: 2 + 3 = 5
+
+Q: Declare a variable named 'x' with value 10 in JavaScript
+A: let x = 10
+Explanation: Use 'let' to declare a variable
+
+Q: What does 'if' statement do?
+A: conditional
+Explanation: It executes code based on a condition
+
+Q: Complete: console.log('Hello');
+A: console.log('Hello');
+Explanation: This prints Hello to the console
+
+
+MEDIUM QUESTIONS
+===============
+
+Q: What is the output of: [1,2,3].map(x => x * 2)?
+A: [2,4,6]
+Explanation: map multiplies each element by 2
+
+Q: Write a function that returns the sum of two numbers
+A: function sum(a,b){return a+b}
+Explanation: Function takes two parameters and returns their sum
+
+Q: What is the time complexity of array lookup?
+A: O(1)
+Explanation: Direct array access is constant time
+
+Q: What does '===' mean in JavaScript?
+A: strict equality
+Explanation: Checks both value and type
+
+
+HARD QUESTIONS
+=============
+
+Q: What is the output of: setTimeout(() => console.log(1), 0); console.log(2);?
+A: 2 1
+Explanation: setTimeout is async, so console.log(2) runs first
+
+Q: Implement a quicksort function
+A: function quicksort(arr){if(arr.length<2)return arr;const pivot=arr[0];const left=arr.slice(1).filter(x=>x<=pivot);const right=arr.slice(1).filter(x=>x>pivot);return[...quicksort(left),pivot,...quicksort(right)]}
+Explanation: Recursive divide-and-conquer sorting algorithm
+
+Q: What is the space complexity of merge sort?
+A: O(n)
+Explanation: Merge sort requires O(n) auxiliary space
+
+Q: Explain closures in one sentence
+A: function with access to outer scope
+Explanation: A closure is a function that remembers variables from its outer scope
+
+
+TIPS FOR ANSWERING
+=================
+
+1. For JavaScript syntax questions, be exact with spacing and punctuation
+2. For algorithm questions, focus on the key terms (O(1), O(n), etc.)
+3. For explanation questions, use the main concept/keyword
+4. The game accepts partial matches, so you don't need to be perfectly exact
+5. Case doesn't matter - answers are compared in lowercase
+
+ATTACK DAMAGE
+============
+- Easy questions: 15 damage (correct) or 5 damage (wrong)
+- Medium questions: 25 damage (correct) or 5 damage (wrong)  
+- Hard questions: 40 damage (correct) or 5 damage (wrong)
+
+EXPERIENCE POINTS
+================
+- Easy: 50 EXP
+- Medium: 75 EXP
+- Hard: 100 EXP
+
+Good luck with your coding battles!

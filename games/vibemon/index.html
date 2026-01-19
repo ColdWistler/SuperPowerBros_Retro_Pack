@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Code Quest RPG</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div id="game-container">
+        <!-- Game World -->
+        <div id="world-container">
+            <canvas id="game-canvas"></canvas>
+            <div id="player-info">
+                <div id="health-bar">
+                    <div id="health-fill"></div>
+                </div>
+                <div id="level-info">Level <span id="player-level">1</span></div>
+                <div id="exp-bar">
+                    <div id="exp-fill"></div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Battle Screen -->
+        <div id="battle-screen" class="hidden">
+            <div id="battle-scene">
+                <!-- Background layers -->
+                <div class="battle-bg">
+                    <div class="battle-ground"></div>
+                    <div class="battle-sky"></div>
+                </div>
+                
+                <!-- Enemy Pokemon Area -->
+                <div id="enemy-side">
+                    <div class="pokemon-container enemy-container">
+                        <div class="pokemon-sprite" id="enemy-sprite">👾</div>
+                        <div class="pokemon-info-box enemy-info">
+                            <div class="pokemon-name-level">
+                                <span id="enemy-name">Wild Coder</span>
+                                <span class="level">Lv<span id="enemy-level">1</span></span>
+                            </div>
+                            <div class="health-bar-container">
+                                <div class="hp-label">HP</div>
+                                <div class="health-bar-bg">
+                                    <div id="enemy-battle-health" class="health-bar-fill"></div>
+                                </div>
+                                <div class="hp-text"><span id="enemy-hp">50</span>/<span id="enemy-max-hp">50</span></div>
+                            </div>
+                            <div class="exp-bar-container">
+                                <div class="exp-bar-bg">
+                                    <div class="exp-bar-fill"></div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Player Pokemon Area -->
+                <div id="player-side">
+                    <div class="pokemon-container player-container">
+                        <div class="pokemon-sprite" id="player-sprite">🧙</div>
+                        <div class="pokemon-info-box player-info">
+                            <div class="pokemon-name-level">
+                                <span>Coder</span>
+                                <span class="level">Lv<span id="player-level-display">1</span></span>
+                            </div>
+                            <div class="health-bar-container">
+                                <div class="hp-label">HP</div>
+                                <div class="health-bar-bg">
+                                    <div id="player-battle-health" class="health-bar-fill"></div>
+                                </div>
+                                <div class="hp-text"><span id="player-hp">100</span>/<span id="player-max-hp">100</span></div>
+                            </div>
+                            <div class="exp-bar-container">
+                                <div class="exp-bar-bg">
+                                    <div class="exp-bar-fill" id="battle-exp-fill"></div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Battle Menu -->
+            <div id="battle-menu">
+                <div id="battle-dialogue-box">
+                    <div id="battle-text">What will you do?</div>
+                </div>
+                
+                <div id="battle-buttons" class="battle-button-grid">
+                    <button id="attack-btn" class="battle-btn main-btn">Loading...</button>
+                    <button id="heavy-attack-btn" class="battle-btn main-btn">Loading...</button>
+                    <button id="run-btn" class="battle-btn escape-btn">Run</button>
+                </div>
+            </div>
+
+            <!-- Question Modal -->
+            <div id="question-modal" class="hidden">
+                <div id="question-content">
+                    <h3 id="question-title">Solve to Attack!</h3>
+                    <div id="question-text"></div>
+                    <input type="text" id="answer-input" placeholder="Your answer">
+                    <div id="question-buttons">
+                        <button id="submit-answer">Submit</button>
+                        <button id="cancel-attack">Cancel</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Location Info -->
+        <div id="location-info">
+            <span id="current-location">Starter Village</span>
+        </div>
+        
+        <!-- Sound Controls -->
+        <div id="sound-controls">
+            <button id="mute-btn" title="Toggle Sound">🔊</button>
+            <input type="range" id="volume-slider" min="0" max="100" value="50" title="Music Volume">
+        </div>
+    </div>
+
+    <script src="asset-manager.js"></script>
+    <script src="sound-manager.js"></script>
+    <script src="game.js"></script>
+</body>
+</html>

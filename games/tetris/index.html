@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Retro Tetris</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="game-container">
+        <div class="game-header">
+            <h1>TETRIS</h1>
+        </div>
+        
+        <div class="game-board-container">
+            <canvas id="gameCanvas" width="300" height="600"></canvas>
+            
+            <div class="side-panel">
+                <div class="score-container">
+                    <div class="score-label">SCORE</div>
+                    <div class="score-value" id="score">0</div>
+                </div>
+                
+                <div class="level-container">
+                    <div class="level-label">LEVEL</div>
+                    <div class="level-value" id="level">1</div>
+                </div>
+                
+                <div class="lines-container">
+                    <div class="lines-label">LINES</div>
+                    <div class="lines-value" id="lines">0</div>
+                </div>
+                
+                <div class="next-piece-container">
+                    <div class="next-label">NEXT</div>
+                    <canvas id="nextCanvas" width="80" height="80"></canvas>
+                </div>
+                
+                <div class="controls">
+                    <div class="control-title">CONTROLS</div>
+                    <div class="control-item">← → : MOVE</div>
+                    <div class="control-item">↓ : SOFT DROP</div>
+                    <div class="control-item">↑ : ROTATE</div>
+                    <div class="control-item">SPACE : HARD DROP</div>
+                    <div class="control-item">P : PAUSE</div>
+                </div>
+            </div>
+        </div>
+        
+        <div class="game-over-overlay" id="gameOverOverlay">
+            <div class="game-over-text">GAME OVER</div>
+            <button class="restart-button" onclick="restartGame()">RESTART</button>
+        </div>
+        
+        <div class="pause-overlay" id="pauseOverlay">
+            <div class="pause-text">PAUSED</div>
+            <div class="continue-text">PRESS P TO CONTINUE</div>
+        </div>
+    </div>
+    
+    <script src="script.js"></script>
+    <div class="crt-effect"></div>
+</body>
+</html>
